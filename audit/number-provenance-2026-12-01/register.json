@@ -1,0 +1,206 @@
+{
+ "summary": {
+  "repo": "JinnZ2/geometric-to-binary",
+  "base_commit": "d45cde3a7be72b51bd793a0a8fba3fa3c53cc9a8",
+  "date": "2026-12-01",
+  "scanner": "numcheck.py (copy in JinnZ2/Living-Intelligence-Database audit/number-provenance-2026-12-01)",
+  "status": "PROPOSED",
+  "counts": {
+   "UNSOURCED": 8
+  },
+  "kind_hint_counts": {
+   "CLAIM_VALUE": 8
+  },
+  "computed_output_excluded": {
+   "values": 0,
+   "files": 0
+  },
+  "values_edited": 0,
+  "efficiency_scope_missing": 0,
+  "slots_added_2026_12_01": [
+   "boundary",
+   "environment_window"
+  ]
+ },
+ "rows": [
+  {
+   "id": "NP-001",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.soil_moisture.epi_confidence",
+   "value": 0.85,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-002",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.temp_ambient.epi_confidence",
+   "value": 0.95,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-003",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.temp_soil_infrared.epi_confidence",
+   "value": 0.9,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-004",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.motion_acoustic.epi_confidence",
+   "value": 0.75,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-005",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.light_spectrum.epi_confidence",
+   "value": 0.8,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-006",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.atmosphere.epi_confidence",
+   "value": 0.88,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-007",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.uv_sensor.epi_confidence",
+   "value": 0.7,
+   "candidate_class": "UNSOURCED",
+   "signals": [],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  },
+  {
+   "id": "NP-008",
+   "file": "sensors_to_physics.json",
+   "json_path": "sensors.rf_spectrum_scanner.epi_confidence",
+   "value": 0.65,
+   "candidate_class": "UNSOURCED",
+   "signals": [
+    "PRECISION_EXCESS"
+   ],
+   "kind_hint": "CLAIM_VALUE",
+   "source_present": false,
+   "suspected_origin": "PATTERN_FILL_SUSPECTED",
+   "reference_condition": null,
+   "units": null,
+   "method": null,
+   "rationale": null,
+   "fill_condition": "CLAIM_VALUE: source + method + reference condition + units, or VOID. DESIGN_OR_EXAMPLE: stated rationale for the chosen value, or mark ILLUSTRATIVE.",
+   "reviewer": null,
+   "review_outcome": null,
+   "status": "PROPOSED",
+   "boundary": null,
+   "environment_window": null
+  }
+ ],
+ "computed_output_files": {}
+}
