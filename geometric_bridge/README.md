@@ -68,4 +68,4 @@ rather than against an external benchmark.
 
 ## License
 
-MIT (matching the `consent.license` field in the repo's `.fieldlink.json`).
+CC0 1.0 Universal (matching the `consent.license` field in the repo's `.fieldlink.json`).

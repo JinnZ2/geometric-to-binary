@@ -70,7 +70,7 @@
           "domain_bridge_catalog":    "Silicon/core/bridges/domain_bridge_catalog.py",
           "hardware_module_chooser":  "Silicon/core/bridges/hardware_modules.py"
         },
-        "consent": { "license": "MIT", "share_ok": true }
+        "consent": { "license": "CC0-1.0", "share_ok": true }
       }
     ],
 
@@ -124,6 +124,6 @@
     },
 
     "offline": true,
-    "consent": { "license": "MIT", "share_ok": true }
+    "consent": { "license": "CC0-1.0", "share_ok": true }
   }
 }
